@@ -1,0 +1,2 @@
+winner,rule
+logistic,"guardrails first, then most saved epochs, tie to simpler candidate"

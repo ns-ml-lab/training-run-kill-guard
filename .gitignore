@@ -1,0 +1,14 @@
+# Data files stay out of Git. The raw LCBench file is CC BY
+# 4.0 and is not redistributed here; prepared tables are
+# rebuilt by the numbered scripts in 3_code.
+2_data/original/
+2_data/prepared/
+
+# Model bundles ship as GitHub Release assets, not in Git.
+*.joblib
+
+# Pre publication audit tool, run locally only.
+3_code/20_audit_public.py
+
+__pycache__/
+.streamlit/

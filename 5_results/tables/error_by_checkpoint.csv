@@ -1,0 +1,4 @@
+checkpoint_epoch,kills,false_kills,saved_epochs,kill_thresholds_used
+5,0,0,0,0.0;0.0;0.0;0.0
+10,17473,141,698920,0.0;0.0;0.03;0.035
+15,6314,25,220990,0.0;0.04;0.005;0.035

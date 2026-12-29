@@ -1,0 +1,10 @@
+item,value,sha256
+winner,logistic,
+winner_bundle.joblib,C:\Users\nares\OneDrive\Documents\My Goals\Ml Coursework\MLProjects\training-run-kill-guard\public-github\4_model\winner_bundle.joblib,9ebb395c18a6df3d53bedb5ae3152dd11c47fda40c083cd8118adc48b63b072b
+winner_thresholds.csv,C:\Users\nares\OneDrive\Documents\My Goals\Ml Coursework\MLProjects\training-run-kill-guard\public-github\5_results\tables\winner_thresholds.csv,0eb3631f8740a6c543616e3729f5b67af0c7ac8f4b9534aa5e76ef678dce1cd4
+11_train_main.py,C:\Users\nares\OneDrive\Documents\My Goals\Ml Coursework\MLProjects\training-run-kill-guard\public-github\3_code\11_train_main.py,336d8f29b556428f17374853db0c4dac0ece8e836b4c71efde1003e1b90ab70f
+13_final_test.py,C:\Users\nares\OneDrive\Documents\My Goals\Ml Coursework\MLProjects\training-run-kill-guard\public-github\3_code\13_final_test.py,a5895cc1c1a1a9efcf9ad5943181227e757a72d6fac59aa01aff8d0c87279de4
+thresholds,"{""5"": [0.005, 0.01], ""10"": [0.005, 0.01], ""15"": [0.03, 0.034999999999999996]}",
+pass_mark,saved>=0.2 false_kill<=0.05 best_lost<=0.5,
+locked_datasets,Fashion-MNIST;adult;covertype;fabert;kc1;numerai28.6;shuttle,
+frozen_at,2026-12-29 03:31:11,

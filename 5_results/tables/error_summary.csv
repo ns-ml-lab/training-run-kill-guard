@@ -1,0 +1,12 @@
+item,value
+winner,logistic
+reproduction_ok,yes
+saved_epochs_share,0.328539
+false_kill_rate,0.029643
+false_kill_count,166
+check_share,0.167000
+best_lost,0.000000
+unusual_runs,4000
+unusual_kills,0
+worst_dataset,christine
+worst_dataset_false_kill_rate,0.200000

@@ -1,0 +1,4 @@
+checkpoint_epoch,kill_threshold,check_threshold
+5,0.005000,0.010000
+10,0.005000,0.010000
+15,0.030000,0.035000

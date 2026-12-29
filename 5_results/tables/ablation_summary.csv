@@ -1,0 +1,5 @@
+feature_set,n_features,saved_epochs_share,false_kill_rate,check_share,worst_fold_best_lost,log_loss
+curve_only,17,0.016009,0.011786,0.160571,0.000000,0.308712
+plus_peer,22,0.377670,0.039821,0.123821,0.000000,0.214009
+plus_config,42,0.417786,0.038571,0.130732,0.000000,0.206024
+all_features,45,0.407086,0.029107,0.130321,0.000000,0.212806

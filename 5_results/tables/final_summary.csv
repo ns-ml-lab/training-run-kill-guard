@@ -1,0 +1,4 @@
+method,saved_epochs_share,saved_runtime_share,false_kill_rate,worst_dataset_false_kill,check_share,best_lost,log_loss,brier,ece,verdict
+winner_logistic,0.372650,0.345429,0.032857,0.110000,0.111071,0.000000,0.199789,0.056326,0.018479,PASS
+rival_fixed_epoch_10_bottom_half,0.400000,0.448534,0.069286,,0.000000,0.000000,,,,
+baseline_no_kill,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,,,,

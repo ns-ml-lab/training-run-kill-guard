@@ -1,0 +1,4 @@
+candidate,mean_log_loss,mean_saved_epochs_share,pooled_false_kill_rate,pooled_check_share,pooled_best_lost,guardrails_pass
+logistic,0.209152,0.328539,0.029643,0.167000,0.000000,yes
+hist_gradient_boosting,0.199247,0.129071,0.021250,0.049625,0.000000,yes
+random_forest,0.193025,0.286259,0.024286,0.203107,0.000000,yes

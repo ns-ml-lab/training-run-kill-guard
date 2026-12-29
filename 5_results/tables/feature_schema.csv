@@ -1,0 +1,53 @@
+column,family,role,eda_trace
+dataset,key,key,"identity and fold only, never a model feature"
+config_id,key,key,"identity and fold only, never a model feature"
+fold,key,key,"identity and fold only, never a model feature"
+good_run,label,label,"exact top 200 rule, EDA tie count 1060"
+final_val_accuracy_percent,label,scoring_only,"final score, banned as a feature"
+checkpoint_epoch,checkpoint,model_feature,"checkpoints 5, 10, 15 of 50"
+checkpoint_fraction,checkpoint,model_feature,"pooled form, per checkpoint models are the rival form"
+val_accuracy_percent,curve,model_feature,curve decile spreads measured in EDA
+best_val_accuracy_percent,curve,model_feature,curve decile spreads measured in EDA
+train_accuracy_percent,curve,model_feature,curve decile spreads measured in EDA
+train_val_gap_percent,curve,model_feature,curve decile spreads measured in EDA
+val_cross_entropy,curve,model_feature,curve decile spreads measured in EDA
+train_loss,curve,model_feature,curve decile spreads measured in EDA
+learning_rate,curve,model_feature,curve decile spreads measured in EDA
+val_slope_all,curve,model_feature,curve decile spreads measured in EDA
+val_slope_recent,curve,model_feature,curve decile spreads measured in EDA
+val_improvement_from_epoch_1,curve,model_feature,curve decile spreads measured in EDA
+val_volatility,curve,model_feature,curve decile spreads measured in EDA
+train_loss_slope_recent,curve,model_feature,curve decile spreads measured in EDA
+epochs_since_best,curve,model_feature,"EDA epochs since best table, good runs sit closer to best"
+best_minus_now_percent,curve,model_feature,"drop from best so far, from EDA curve table"
+lr_ratio_to_start,curve,model_feature,"schedule shape constant in EDA, ratio keeps schedule state"
+peer_percentile,peer,model_feature,"peer decile spread 0.666 at epoch 15, strongest EDA signal"
+gap_to_best_peer_percent,peer,model_feature,"peer decile spread 0.666 at epoch 15, strongest EDA signal"
+gap_to_median_peer_percent,peer,model_feature,"peer decile spread 0.666 at epoch 15, strongest EDA signal"
+peer_count,peer,model_feature,peer group size at checkpoint
+peer_missing_flag,peer,model_feature,"peer missing 0 in prepared data, flag routes to Check in the app"
+elapsed_seconds,runtime,model_feature,runtime deciles measured in EDA
+seconds_per_epoch,runtime,model_feature,runtime deciles measured in EDA
+log_elapsed_seconds,runtime,model_feature,log shape for wide runtime range
+config_batch_size,config,model_feature,config known at run start
+config_max_dropout,config,model_feature,config known at run start
+config_max_dropout_log,config,model_feature,"log transform, positive wide range field"
+config_cosine_annealing_T_max,config,model_feature,config known at run start
+config_cosine_annealing_eta_min,config,model_feature,config known at run start
+config_max_units,config,model_feature,config known at run start
+config_num_layers,config,model_feature,config known at run start
+config_learning_rate,config,model_feature,config known at run start
+config_learning_rate_log,config,model_feature,"log transform, positive wide range field"
+config_momentum,config,model_feature,config known at run start
+config_weight_decay,config,model_feature,config known at run start
+config_weight_decay_log,config,model_feature,"log transform, positive wide range field"
+config_imputation_strategy_cat,config,model_feature,"category text, encoding fit inside training folds only"
+config_learning_rate_scheduler_cat,config,model_feature,"category text, encoding fit inside training folds only"
+config_loss_cat,config,model_feature,"category text, encoding fit inside training folds only"
+config_network_cat,config,model_feature,"category text, encoding fit inside training folds only"
+config_normalization_strategy_cat,config,model_feature,"category text, encoding fit inside training folds only"
+config_optimizer_cat,config,model_feature,"category text, encoding fit inside training folds only"
+config_activation_cat,config,model_feature,"category text, encoding fit inside training folds only"
+config_mlp_shape_cat,config,model_feature,"category text, encoding fit inside training folds only"
+unusual_sign_count,unusual,routing_only,"stricter distance sign, EDA quartile sign flagged 24 of 28, too broad"
+unusual_flag,unusual,routing_only,"at least 2 strict signs, routes to Check, never a Kill feature"

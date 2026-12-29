@@ -1,0 +1,12 @@
+finding,evidence_count,step6_feature_idea,step7_candidate_or_rival,risk,keep_or_drop
+"Checkpoint accuracy separates good runs, decile spread at epoch 15 is 0.232",56000,val_accuracy_percent level,all candidates,level alone can mislead on shifted datasets,keep
+"Peer rank separates good runs, decile spread at epoch 15 is 0.666",56000,peer_percentile and peer gaps,all candidates and median peer rival,peer context may be missing in real use,keep
+Recent slope signal spread at epoch 15 is -0.055,56000,val_slope_recent and val_slope_all,all candidates,slope is noisy for slow starters,keep
+Slow starters are 0.006 of development runs and still finish good,56000,best so far and epochs since best style curve facts,patience rival,killing slow starters raises false kill risk,keep
+Fast starters are 0.401 of development runs and do not finish good,56000,"curve level with slope, not level alone",fixed epoch rival,early strength can fade,keep
+Label ties at the exact cutoff add 1060 runs outside the exact top 200 across datasets,28,"none, label rule only",none,tie handling changes the good rate if done loosely,keep
+24 of 28 datasets show at least one unusual shift sign at checkpoint 10,28,unusual dataset signs as Check routing facts,guard form with Check route,pooled score can fail on a shifted dataset,keep
+Peer missing count in prepared data is 0,168000,peer missing flag and Check route,safer peer missing variant,real use may lack peer context even when this data does not,keep
+"Weak or reversed signal for train_val_gap_percent at epoch 15, spread -0.011",56000,train_val_gap_percent,none unless Step 8 ablation supports it,weak facts add noise,drop
+Duplicate checkpoint rows counted 0,168000,"none, quality only",none,duplicates would double count evidence,keep
+Learning rate schedule shapes counted {'decreasing': 56000},56000,learning rate schedule state,all candidates,schedule change can look like a curve change,keep
