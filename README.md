@@ -75,7 +75,8 @@ checked by `3_code/17_check_app_parity.py`.
 - `2_data/`: data notes and the split manifest (raw data
   is not included)
 - `3_code/`: numbered scripts in pipeline order
-- `4_model/`: the frozen bundle
+- `4_models/`: the model card. The frozen bundle ships as
+  a Release asset; place it in `4_model/` to run
 - `5_results/`: tables, figures, and the final report
 - `demo/`: the Streamlit demo app
 
