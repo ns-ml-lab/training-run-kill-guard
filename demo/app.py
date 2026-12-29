@@ -27,6 +27,9 @@ APP_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = APP_DIR.parent
 BUNDLE_PATH = PROJECT_ROOT / "4_model" / "winner_bundle.joblib"
 FEATURES_PATH = PROJECT_ROOT / "2_data" / "prepared" / "model_features.csv"
+EXAMPLES_PATH = APP_DIR / "example_runs.csv"
+BUNDLE_URL = ("https://github.com/ns-ml-lab/training-run-kill-guard"
+              "/releases/download/v1.0/winner_bundle.joblib")
 VERSION_ID = "kill-guard-logistic-v1"
 CHECKPOINTS = [5, 10, 15]
 TOTAL_EPOCHS = 50
@@ -48,17 +51,31 @@ ADVICE_STYLE = {
 
 
 def load_bundle():
-    # Load the frozen bundle and its thresholds.
+    # Load the frozen bundle and its thresholds. Local runs
+    # use the bundle in 4_model. A public deployment has no
+    # 4_model folder, so it downloads the same bundle from
+    # the GitHub Release once and caches it in the temp dir.
+    path = BUNDLE_PATH
+    if not path.exists():
+        import tempfile
+        import urllib.request
+
+        path = Path(tempfile.gettempdir()) / "winner_bundle.joblib"
+        if not path.exists():
+            urllib.request.urlretrieve(BUNDLE_URL, path)
     import joblib
 
-    bundle = joblib.load(BUNDLE_PATH)
+    bundle = joblib.load(path)
     thresholds = {int(cp): tuple(vals) for cp, vals in bundle["thresholds"].items()}
     return bundle, thresholds
 
 
 def load_feature_rows():
-    # Load the prepared example feature rows.
-    with FEATURES_PATH.open(newline="", encoding="utf-8") as handle:
+    # Load the prepared example feature rows. Local runs use
+    # the full table; a public deployment uses the smaller
+    # example file that ships inside demo/.
+    path = FEATURES_PATH if FEATURES_PATH.exists() else EXAMPLES_PATH
+    with path.open(newline="", encoding="utf-8") as handle:
         return list(csv.DictReader(handle))
 
 
