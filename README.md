@@ -60,6 +60,10 @@ run against its peers on the same task is what works.
 
 ## Demo
 
+Live demo: https://training-run-kill-guard.streamlit.app
+
+Or run it locally:
+
 ```
 streamlit run demo/app.py
 ```

@@ -3,6 +3,13 @@
 A Streamlit demo of the frozen Training Run Kill Guard
 (version kill-guard-logistic-v1).
 
+Live demo: https://training-run-kill-guard.streamlit.app
+
+The public app serves example runs from three datasets
+(APSFailure, christine, phoneme) and downloads the frozen
+bundle from GitHub Release v1.0 at startup. Local runs use
+the full prepared table when it is present.
+
 ## Run it
 
 From the project root:
